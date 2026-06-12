@@ -1,32 +1,39 @@
-<h1 align="center">Hi 👋, I'm MONISH DHANVANTAR SAMBANGI</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# ⚜️ MONISH DHANVANTAR SAMBANGI ⚜️
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mdhanvantar-web&label=Profile%20views&color=0e75b6&style=flat" alt="mdhanvantar-web" /> </p>
+### Founder • Builder • Future Aerospace Engineer 🚀
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mdhanvantar-web" alt="mdhanvantar-web" /></a> </p>
+*"Building technology that creates real-world impact."*
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+---
 
-- 🔭 I’m currently working on [E-VARA](https://github.com/SHAURYASANYAL3/E-vara)
+## 🚀 About Me
 
-- 🌱 I’m currently learning **PYTHON**
+* 👑 Founder of **E-VARA**
+* 👑 Founder of **TrustLayer**
+* 🚀 Developing the **MAG-X Aerospace Concept**
+* 🤖 Exploring Artificial Intelligence and Emerging Technologies
+* 💻 Building products, startups and engineering concepts
+* 🌱 Currently learning Python and advanced software development
+* 🏎️ Formula 1 Enthusiast | Max Verstappen Fan
 
-- 💬 Ask me about **JAVA**
+---
 
-- 📫 How to reach me **mdhanvantar@gmail.com**
+## 🌟 Ventures
 
-- ⚡ Fun fact **I AM THE MOST MANIAC PERSON YOU WILL EVER MEET**
+### E-VARA
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/monish-dhanvantar-sambangi-954397377" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="monish-dhanvantar-sambangi-954397377" height="30" width="40" /></a>
-</p>
+Protecting digital identities from AI-generated threats.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+### TrustLayer
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mdhanvantar-web&show_icons=true&locale=en&layout=compact" alt="mdhanvantar-web" /></p>
+TrustLayer creates verified digital trust profiles for informal workers through work and earning activity.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mdhanvantar-web&show_icons=true&locale=en" alt="mdhanvantar-web" /></p>
+### MAG-X
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mdhanvantar-web&" alt="mdhanvantar-web" /></p>
+Advanced aerospace vehicle concept focused on reusable launch systems and next-generation propulsion architectures.
+
+---
+
+## 🎯 Vision
+
+To build companies and technologies that solve meaningful problems at scale.
