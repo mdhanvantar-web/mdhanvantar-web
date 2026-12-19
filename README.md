@@ -1,56 +1,107 @@
-# Hi, I'm Monish Dhanvantar Sambangi
+<div align="center">
 
-**B.Tech Cyber Security student (2025–2029)** · Visakhapatnam, India · Open to **remote / work-from-home** SOC & security analyst internships
+# Monish Dhanvantar Sambangi
 
-I learn by building things that actually run — then I look at how they break.
+**I build things that run — then I figure out how to break and defend them.**
 
-- 🔭 Current focus: SOC fundamentals — Linux, TCP/IP, log triage, Wireshark, MITRE ATT&CK, Wazuh
-- 🛠️ I build with: Python, Java, JavaScript, HTML/CSS, React (familiar)
-- 🎮 I also ship creative software: browser games, desktop games, and interactive web projects
-- 📫 monishdhanvantar20@gmail.com · [+91 8341165084](tel:+918341165084) · [LinkedIn](https://linkedin.com/in/monish-dhanvantar-sambangi-954397377/)
+`Cyber Security B.Tech '29` · `Vizag, India` · `Builder` · `Blue-team curious`
+
+[![GitHub](https://img.shields.io/badge/GitHub-mdhanvantar--web-181717?style=for-the-badge&logo=github)](https://github.com/mdhanvantar-web)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Monish_Dhanvantar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/monish-dhanvantar-sambangi-954397377/)
+[![Mail](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:monishdhanvantar20@gmail.com)
+
+</div>
 
 ---
 
-## What I'm building now
+```text
+> whoami
+  monish — second-year cyber security student who learns by shipping
 
-### [security-log-analyzer](https://github.com/mdhanvantar-web/security-log-analyzer)
-Python CLI that parses SSH-style auth logs, summarizes failed logins by IP/user/hour, and flags brute-force patterns in a rolling time window. No external dependencies, includes tests and sample data.
+> current mission
+  build cool software, understand the security underneath it,
+  and get dangerously good at reading signals in noisy logs
 
-```bash
-python log_analyzer.py sample_auth.log --threshold 5 --window-minutes 10
+> status
+  shipping projects · breaking labs · leveling up
 ```
 
-Why it matters: the same signals map to real SOC triage — password spray, repeated failures, and the escalation case where failures are followed by a successful login.
+## ⚡ What I'm into
+
+- 🛡️ **Security ops** — alert triage, log analysis, detection rules, the "why did this fire?" rabbit hole
+- 🧪 **Building to learn** — games, web apps, data projects, small security tools
+- 🔍 **How things work** — from client-side hashing to brute-force patterns in auth logs
+- 🎮 **Creative engineering** — because a 3D browser shooter teaches you more than a tutorial
+
+## 🧰 Toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+</p>
+
+**Also poking at:** Wazuh · MITRE ATT&CK · Nmap · networking fundamentals · detection engineering
+
+## 🚀 Featured builds
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/mdhanvantar-web/security-log-analyzer">🔎 security-log-analyzer</a></h3>
+      <p>Python CLI that reads SSH auth logs, spots brute-force/password-spray patterns in a rolling window, and spits out a clean report or JSON.</p>
+      <p><code>Python</code> <code>SOC</code> <code>Log Analysis</code> <code>CLI</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/mdhanvantar-web/neon-breach-game">🎮 Neon Breach</a></h3>
+      <p>A browser 3D arena shooter built from scratch — 5 enemy archetypes, wave modifiers, critical-hit detection, adaptive WebAudio. No game engine.</p>
+      <p><code>JavaScript</code> <code>Three.js</code> <code>WebGL</code> <code><a href="https://neon-breach-game-three.vercel.app">Play live ↗</a></code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/mdhanvantar-web/E-vara">🛡️ E-VARA</a></h3>
+      <p>Privacy-first identity intelligence platform (fork/contributor). I traced client-side SHA-256 hashing, edge-worker processing, and risk scoring end to end.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Privacy</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/mdhanvantar-web/Netflix-EDA-Project">📊 Netflix EDA</a></h3>
+      <p>Cleaned and explored a real catalog dataset to surface trends across genres, ratings, and release years.</p>
+      <p><code>Python</code> <code>Pandas</code> <code>Matplotlib</code> <code>Seaborn</code></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+- **[F1GAME](https://github.com/mdhanvantar-web/F1GAME)** — desktop driving game from scratch with a fixed-timestep loop, AABB collision, and scoring. `Java` `Swing`
+- **[Titanic Survival Prediction](https://github.com/mdhanvantar-web/Titanic-Survival-Prediction)** — end-to-end ML notebook: feature engineering, training, evaluation. `Python` `scikit-learn`
+- **[Assignment Tracker](https://github.com/mdhanvantar-web/assignment-trams)** — clean, responsive task tracker deployed live. `HTML` `CSS` · [Live ↗](https://assignment-trams.vercel.app)
+
+</details>
+
+## 📡 Right now
+
+```diff
++ building small security tools with tests and clean READMEs
++ practicing log triage and detection logic
++ turning labs into proof, not just notes
+! learning in public, one commit at a time
+```
 
 ---
 
-## Selected projects
+<div align="center">
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Neon Breach](https://github.com/mdhanvantar-web/neon-breach-game) | Solo-built browser 3D arena shooter — 5 enemy archetypes, wave modifiers, critical-hit detection, adaptive WebAudio score. [Play it](https://neon-breach-game-three.vercel.app) | JavaScript, Three.js, WebGL, WebAudio |
-| [E-VARA](https://github.com/mdhanvantar-web/E-vara) | Privacy-first identity intelligence platform (fork/contributor). Traced client-side SHA-256 hashing, edge-worker processing, and risk scoring. | React, TypeScript, Supabase, Vite |
-| [Netflix EDA](https://github.com/mdhanvantar-web/Netflix-EDA-Project) | Cleaned and explored a Netflix catalog dataset; visualized trends across genres, ratings and release years. | Python, Pandas, Matplotlib, Seaborn |
-| [F1GAME](https://github.com/mdhanvantar-web/F1GAME) | Desktop driving game built from scratch — fixed-timestep loop, AABB collision, scoring. | Java, Swing |
-| [Titanic Survival Prediction](https://github.com/mdhanvantar-web/Titanic-Survival-Prediction) | Supervised classification notebook: feature engineering, training, held-out evaluation. | Python, scikit-learn, Pandas |
-| [Assignment Tracker](https://github.com/mdhanvantar-web/assignment-trams) | Semantic, responsive task tracker deployed publicly. [Live](https://assignment-trams.vercel.app) | HTML, CSS |
+*Building. Breaking. Learning. Repeating.*
 
----
-
-## Skills
-
-- **Languages:** Python, Java, JavaScript (used) · C, TypeScript (familiar)
-- **Security (learning / lab):** Linux CLI, TCP/IP, DNS, HTTP, Wireshark, Nmap, MITRE ATT&CK, Wazuh/SIEM basics
-- **Web:** HTML5, CSS3, responsive design, React (familiar), Vite
-- **Data:** Pandas, Matplotlib, Seaborn, scikit-learn fundamentals
-- **Tools:** Git, GitHub, VS Code, Jupyter
-
----
-
-## Currently learning
-
-- Writing and testing Wazuh decoders/rules for auth-log alerts
-- Mapping detections to MITRE ATT&CK techniques
-- Building small Python security utilities with tests and clear READMEs
-
-*Honest note: I don't claim production SOC experience or certifications I haven't earned. I show the work instead.*
+</div>
