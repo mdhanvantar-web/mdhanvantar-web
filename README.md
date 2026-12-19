@@ -7,8 +7,7 @@
 `Cyber Security B.Tech '29` · `Vizag, India` · `Builder` · `Blue-team curious`
 
 [![GitHub](https://img.shields.io/badge/GitHub-mdhanvantar--web-181717?style=for-the-badge&logo=github)](https://github.com/mdhanvantar-web)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Monish_Dhanvantar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/monish-dhanvantar-sambangi-954397377/)
-[![Mail](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:monishdhanvantar20@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Monish_Dhanvantar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=monishdhanvantar20@gmail.com)
 
 </div>
 
@@ -89,6 +88,22 @@
 
 </details>
 
+## 🟣 Contribution Gauntlet
+
+<div align="center">
+
+*Every square is a mission. The snake collects them all.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdhanvantar-web/mdhanvantar-web/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mdhanvantar-web/mdhanvantar-web/output/github-contribution-grid-snake.svg" />
+  <img alt="Avengers-themed contribution snake" src="https://raw.githubusercontent.com/mdhanvantar-web/mdhanvantar-web/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+`🟣 Power` · `🔵 Space` · `🔴 Reality` · `🟡 Mind` · `🟢 Time` · `🟠 Soul`
+
+</div>
+
 ## 📡 Right now
 
 ```diff
@@ -102,6 +117,8 @@
 
 <div align="center">
 
-*Building. Breaking. Learning. Repeating.*
+**"I am... inevitable."** — *every pending commit*
+
+<sub>building · breaking · learning · repeating</sub>
 
 </div>
